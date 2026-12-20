@@ -1,16 +1,24 @@
-## Hi there 👋
+# Евгений Смирнов
 
-<!--
-**Supaplex777/Supaplex777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation Specialist | Python · SQL · PostgreSQL · REST API**
 
-Here are some ideas to get you started:
+Развиваюсь в области внедрения искусственного интеллекта, автоматизации бизнес-процессов, обработки и анализа данных. Обучаюсь в Нетологии по программе «Специалист по искусственному интеллекту».
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Избранные проекты
+
+| Проект | Описание | Технологии |
+|---|---|---|
+| [Профессиональное портфолио](https://github.com/Supaplex777/evgeny-portfolio-timeweb) | Веб-портфолио с ИИ-ассистентом, проектами и сертификатами | Node.js, Express, Supabase, REST API |
+| [TerraIntel](https://github.com/Supaplex777/evgeny-portfolio-timeweb#terraintel-mvp) | Учебный MVP статистического анализа магнитометрических данных и геопривязки | JavaScript, Robust Z/MAD, API |
+| [Netology Cat Backup](https://github.com/Supaplex777/netology-cat-backup) | Курсовая работа по интеграции REST API и резервному копированию в Яндекс.Диск | Python, requests, pytest |
+| [Python — базовый курс](https://github.com/Supaplex777/generation-python-beginner) | Четыре учебных мини-проекта | Python |
+
+## Направления развития
+
+- AI-автоматизация и интеграция API.
+- SQL, PostgreSQL и обработка данных.
+- Тестирование, Git и документация.
+- Практические проекты Нетологии.
+
+[Открыть сайт-портфолио](https://supaplex777-evgeny-portfolio-timeweb-1140.twc1.net/)
+
