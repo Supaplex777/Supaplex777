@@ -13,9 +13,15 @@
 | [Автоматизация резервного копирования — Netology Cat Backup](https://github.com/Supaplex777/netology-cat-backup) | Курсовая работа по интеграции REST API и резервному копированию в Яндекс.Диск | Python, requests, pytest |
 | [Практические мини-проекты на Python](https://github.com/Supaplex777/generation-python-beginner) | Четыре учебных мини-проекта | Python |
 
+## Подтверждение результатов
+
+- **Сайт-портфолио и TerraIntel:** [демонстрация сайта](https://supaplex777-evgeny-portfolio-timeweb-1140.twc1.net/), [автоматические тесты CI](https://github.com/Supaplex777/evgeny-portfolio-timeweb/actions/runs/40551744286). В TerraIntel обработка CSV и статистическое выявление аномалий выполняются в браузере, а ИИ помогает интерпретировать результаты; выводы требуют проверки специалистом.
+- **Netology Cat Backup:** [описание работы, запуск, примеры и проверки](https://github.com/Supaplex777/netology-cat-backup#примеры-реальной-работы). Программа интегрирует два внешних API и сохраняет результат в JSON; обработаны ошибки сети и ответы API.
+- **Python:** [четыре мини-проекта с инструкциями](https://github.com/Supaplex777/generation-python-beginner#проекты).
+
 ## Практика Нетологии
 
-[Каталог практических проектов и учебных работ](https://github.com/Supaplex777/netology-practice-portfolio) — Python, SQL, PostgreSQL, ИИ и автоматизация. Новые решения добавляются после выполнения и проверки.
+[Каталог практических проектов и учебных работ](https://github.com/Supaplex777/netology-practice-portfolio) — Python, SQL, PostgreSQL, ИИ и автоматизация. Курсовая по REST API уже опубликована; остальные разделы подготовлены для материалов следующих практических работ. Новые решения добавляются после выполнения и проверки.
 
 ## Направления развития
 
