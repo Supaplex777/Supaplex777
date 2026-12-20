@@ -15,7 +15,7 @@
 
 ## Подтверждение результатов
 
-- **Сайт-портфолио и TerraIntel:** [демонстрация сайта](https://supaplex777-evgeny-portfolio-timeweb-1140.twc1.net/), [страница TerraIntel](https://supaplex777-evgeny-portfolio-timeweb-1140.twc1.net/terraintel/), [автоматические тесты CI](https://github.com/Supaplex777/evgeny-portfolio-timeweb/actions/runs/40551744286). В TerraIntel обработка CSV и статистическое выявление аномалий выполняются в браузере, а ИИ помогает интерпретировать результаты; выводы требуют проверки специалистом.
+- **Сайт-портфолио и TerraIntel:** [демонстрация сайта](https://supaplex777-evgeny-portfolio-timeweb-1140.twc1.net/), [страница TerraIntel](https://supaplex777-evgeny-portfolio-timeweb-1140.twc1.net/terraintel/), [автоматические тесты CI](https://github.com/Supaplex777/evgeny-portfolio-timeweb/actions/runs/40551744286) — 94/94 тестов всего приложения на Node.js 20 и 22 (в каждом окружении). В TerraIntel обработка CSV и статистическое выявление аномалий выполняются в браузере, а ИИ помогает интерпретировать результаты; выводы требуют проверки специалистом. Часть модулей ещё в разработке; эффективность пилота предстоит измерить.
 - **Netology Cat Backup:** [описание работы, запуск, примеры и проверки](https://github.com/Supaplex777/netology-cat-backup#примеры-реальной-работы). Программа интегрирует два внешних API и сохраняет результат в JSON; обработаны ошибки сети и ответы API.
 - **Python:** [четыре мини-проекта с инструкциями](https://github.com/Supaplex777/generation-python-beginner#проекты).
 
