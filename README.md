@@ -13,6 +13,10 @@
 | [Автоматизация резервного копирования — Netology Cat Backup](https://github.com/Supaplex777/netology-cat-backup) | Курсовая работа по интеграции REST API и резервному копированию в Яндекс.Диск | Python, requests, pytest |
 | [Практические мини-проекты на Python](https://github.com/Supaplex777/generation-python-beginner) | Четыре учебных мини-проекта | Python |
 
+## Практика Нетологии
+
+[Каталог практических проектов и учебных работ](https://github.com/Supaplex777/netology-practice-portfolio) — Python, SQL, PostgreSQL, ИИ и автоматизация. Новые решения добавляются после выполнения и проверки.
+
 ## Направления развития
 
 - AI-автоматизация и интеграция API.
