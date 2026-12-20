@@ -8,10 +8,10 @@
 
 | Проект | Описание | Технологии |
 |---|---|---|
-| [Профессиональное портфолио](https://github.com/Supaplex777/evgeny-portfolio-timeweb) | Веб-портфолио с ИИ-ассистентом, проектами и сертификатами | Node.js, Express, Supabase, REST API |
-| [TerraIntel](https://github.com/Supaplex777/evgeny-portfolio-timeweb#terraintel-mvp) | Учебный MVP статистического анализа магнитометрических данных и геопривязки | JavaScript, Robust Z/MAD, API |
-| [Netology Cat Backup](https://github.com/Supaplex777/netology-cat-backup) | Курсовая работа по интеграции REST API и резервному копированию в Яндекс.Диск | Python, requests, pytest |
-| [Python — базовый курс](https://github.com/Supaplex777/generation-python-beginner) | Четыре учебных мини-проекта | Python |
+| [Сайт-портфолио с ИИ-ассистентом](https://github.com/Supaplex777/evgeny-portfolio-timeweb) | Веб-портфолио с ИИ-ассистентом, проектами и сертификатами | Node.js, Express, Timeweb Cloud, REST API |
+| [TerraIntel — анализ данных БПЛА и магнитометра](https://github.com/Supaplex777/evgeny-portfolio-timeweb#terraintel-mvp) | Учебный MVP статистического анализа магнитометрических данных и геопривязки | JavaScript, Robust Z/MAD, API |
+| [Автоматизация резервного копирования — Netology Cat Backup](https://github.com/Supaplex777/netology-cat-backup) | Курсовая работа по интеграции REST API и резервному копированию в Яндекс.Диск | Python, requests, pytest |
+| [Практические мини-проекты на Python](https://github.com/Supaplex777/generation-python-beginner) | Четыре учебных мини-проекта | Python |
 
 ## Направления развития
 
